@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Porsche 911 Showcase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <canvas id="c" aria-hidden="true"></canvas>
+    <div class="scene-shade" aria-hidden="true"></div>
+
+    <div id="loading">Loading 0%</div>
+
+    <header class="topbar">
+      <a class="mark" href="#hero" aria-label="Porsche 911 showcase home">911</a>
+      <nav aria-label="Page sections">
+        <a href="#heritage">Heritage</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#presence">Presence</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="panel hero reveal" id="hero">
+        <div class="copy hero-copy" data-depth="0.22">
+          <p class="eyebrow">Porsche 911</p>
+          <h1>One shape. Six decades of speed.</h1>
+          <p>
+            A rear-engined icon refined through generations: compact, precise,
+            unmistakable, and built around the feel of the road.
+          </p>
+        </div>
+      </section>
+
+      <section class="panel split" id="heritage">
+        <div class="copy narrow reveal" data-depth="-0.16">
+          <p class="eyebrow">Heritage</p>
+          <h2>Designed to evolve, never disappear.</h2>
+          <p>
+            The 911 keeps its familiar roofline, round lamps, and planted stance,
+            while every generation sharpens the details around performance and control.
+          </p>
+        </div>
+        <div class="stat-stack reveal" data-depth="0.28">
+          <article class="stat">
+            <span>1963</span>
+            <p>Original 911 debut</p>
+          </article>
+          <article class="stat">
+            <span>RR</span>
+            <p>Rear engine character</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel split right" id="engineering">
+        <div class="copy narrow reveal" data-depth="0.2">
+          <p class="eyebrow">Engineering</p>
+          <h2>Grip, balance, and boost in one continuous motion.</h2>
+          <p>
+            Modern 911 performance blends turbocharged power with fast-shifting
+            drivetrains, active chassis systems, and an obsessive focus on steering feel.
+          </p>
+        </div>
+        <div class="spec-grid reveal" data-depth="-0.2">
+          <article>
+            <span>Flat-six</span>
+            <p>Signature boxer layout</p>
+          </article>
+          <article>
+            <span>PDK</span>
+            <p>Dual-clutch precision</p>
+          </article>
+          <article>
+            <span>AWD</span>
+            <p>Available all-weather traction</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel final" id="presence">
+        <div class="copy final-copy reveal" data-depth="0.18">
+          <p class="eyebrow">Presence</p>
+          <h2>Still reads as a 911 from a single glance.</h2>
+          <p>
+            Wide haunches, clean surfacing, and a low cockpit make the car feel
+            sculpted around momentum even before it moves.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
